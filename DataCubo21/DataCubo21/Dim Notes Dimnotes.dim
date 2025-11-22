@@ -1,0 +1,273 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="23427a07-1b5b-45a1-b49b-48316581241b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Notes Dimnotes</ID>
+  <Name>Dim Notes Dimnotes</Name>
+  <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1921" scrolltop="-4224" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7144" y="12453" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimNotes_dimnotes" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3263" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bf0c0000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimNotes_dimnotes" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1921</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4224</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="1cf5702e-f704-4261-9e24-d08d8980b02b">
+    <DataSourceViewID>Data Cubo2</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="b556177a-7e64-4a93-8ef8-8350723e179d">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <DimensionPermissions>
+    <DimensionPermission dwd:design-time-name="98815591-8bd2-4bc3-aa07-72e943d65024">
+      <ID>DimensionPermission</ID>
+      <Name>DimensionPermission</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <RoleID>Role</RoleID>
+      <ReadDefinition>Allowed</ReadDefinition>
+      <Read>Allowed</Read>
+    </DimensionPermission>
+  </DimensionPermissions>
+  <Attributes>
+    <Attribute dwd:design-time-name="2b2fcd9b-7ea6-4b78-8303-f0cc7cbf7abc">
+      <ID>Id</ID>
+      <Name>Id</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="44a810cb-791f-461c-8220-a125dfa18e1b">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d6e7ea8c-006a-44de-8bea-0296a3a5d54e">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="789e7acd-bd37-4c96-b2a6-1a7649e90412">
+          <AttributeID>First Partial</AttributeID>
+          <Name>First Partial</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="0a58b89d-73d3-4088-8257-53fce9ff0112">
+          <AttributeID>Second Partial</AttributeID>
+          <Name>Second Partial</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a7863d03-2561-4162-91a2-c902b053ebc3">
+          <AttributeID>First Semester</AttributeID>
+          <Name>First Semester</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ad3cd846-52c6-44b5-88a0-7bf333a232fb">
+          <AttributeID>Third Partial</AttributeID>
+          <Name>Third Partial</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="77a187d8-abd0-4a55-a891-f7ed786f785c">
+          <AttributeID>Quarter Partial</AttributeID>
+          <Name>Quarter Partial</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f0b28ee1-2b62-4283-85aa-f5ff508039af">
+          <AttributeID>Second Semester</AttributeID>
+          <Name>Second Semester</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="af94bd8c-6ee0-42a0-9574-1e24f44623e1">
+          <AttributeID>Final Grade</AttributeID>
+          <Name>Final Grade</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2299a718-0ebe-44bb-bc8e-c39f264097eb">
+          <AttributeID>Special Note</AttributeID>
+          <Name>Special Note</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f25a8a86-64f0-4370-975d-b80a15220640">
+      <ID>First Partial</ID>
+      <Name>First Partial</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3a816ef6-b2d8-40a8-b713-f0db2231907d">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bf0af1d4-e3ae-4c77-a3bf-03f53e153a11">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>FirstPartial</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2f4fef01-13d0-484c-8e5a-280c34fb6835">
+      <ID>Second Partial</ID>
+      <Name>Second Partial</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="da267898-bba9-487f-9762-8ffd69c8cecc">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="eed238e7-1d0a-4862-a072-260e29141ae9">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>SecondPartial</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="885cec39-1219-4eb1-8417-af27eff253f3">
+      <ID>First Semester</ID>
+      <Name>First Semester</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0fc243dd-9066-4654-bb2e-4f9221aade23">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c4d24362-aa79-445a-9731-d385ec3ceeaa">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>FirstSemester</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2666e069-da86-4bb6-ad97-8beecdef6f3c">
+      <ID>Third Partial</ID>
+      <Name>Third Partial</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7fb096bd-6061-46de-ba49-9c1af5822bd2">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d61abee3-9864-43b3-95a5-6f9f49778786">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>ThirdPartial</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="966e5dac-8042-4b6f-8876-0de718975caa">
+      <ID>Quarter Partial</ID>
+      <Name>Quarter Partial</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="61138d8b-49e5-4753-9641-266caf9ce626">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ac31400a-879a-4f51-a669-dcd250b0e5a7">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>QuarterPartial</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="48fa618b-ef3a-4db6-b138-f6950f406080">
+      <ID>Second Semester</ID>
+      <Name>Second Semester</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e463c80c-cefb-464b-8922-e482b3b2b6ab">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="57712c02-dd61-46bf-a4ca-f6d9d4efb488">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>SecondSemester</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="06efa2fc-cff6-4f48-a01f-2242b83b359f">
+      <ID>Final Grade</ID>
+      <Name>Final Grade</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4a150aee-f09a-4070-9eda-db17cea07cac">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4801d318-97c2-4a1b-b898-5abeb69c92ae">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>FinalGrade</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="863525d3-fe33-4736-87f0-c7985d10ddeb">
+      <ID>Special Note</ID>
+      <Name>Special Note</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="21ef7469-885b-41e4-8ed2-6ce4efb89d48">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d9a090f0-9f96-4036-a6b0-d4bc6d41a92e">
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+            <ColumnID>SpecialNote</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

@@ -1,0 +1,127 @@
+﻿<ConfigurationSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Database>
+    <DataSources>
+      <DataSource>
+        <ID>Data Cubo2</ID>
+        <ConnectionString>Provider=SQLOLEDB.1;Data Source=DESKTOP-9VH7CLA;Password=;User ID=;Initial Catalog=DataCubo2</ConnectionString>
+        <ImpersonationInfo>
+          <ImpersonationMode xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">ImpersonateServiceAccount</ImpersonationMode>
+          <Account xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">UserPainam</Account>
+          <ImpersonationInfoSecurity xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">PasswordRemoved</ImpersonationInfoSecurity>
+        </ImpersonationInfo>
+      </DataSource>
+    </DataSources>
+    <Dimensions>
+      <Dimension>
+        <ID>Dimen Student Dimstudent</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Group Dimgroup</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Mentor Dimmentor</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Hour Dimhour</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Notes Dimnotes</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Subject Dimsubject</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Teacher Dimteacher</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Dim Time Dimtime</ID>
+      </Dimension>
+      <Dimension>
+        <ID>Fact Registration Dimfactregistration</ID>
+      </Dimension>
+    </Dimensions>
+    <Cubes>
+      <Cube>
+        <ID>Data Cubo2</ID>
+        <MeasureGroups>
+          <MeasureGroup>
+            <ID>Dimen Student Dimstudent</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dimen Student Dimstudent</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Group Dimgroup</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Group Dimgroup</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Mentor Dimmentor</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Mentor Dimmentor</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Hour Dimhour</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Hour Dimhour</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Notes Dimnotes</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Notes Dimnotes</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Subject Dimsubject</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Subject Dimsubject</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Teacher Dimteacher</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Teacher Dimteacher</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Dim Time Dimtime</ID>
+            <Partitions>
+              <Partition>
+                <ID>Dim Time Dimtime</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+          <MeasureGroup>
+            <ID>Fact Registration Dimfactregistration</ID>
+            <Partitions>
+              <Partition>
+                <ID>Fact Registration Dimfactregistration</ID>
+              </Partition>
+            </Partitions>
+          </MeasureGroup>
+        </MeasureGroups>
+      </Cube>
+    </Cubes>
+    <DataSourceImpersonationInfo>
+      <ImpersonationMode xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">Default</ImpersonationMode>
+      <ImpersonationInfoSecurity xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">Unchanged</ImpersonationInfoSecurity>
+    </DataSourceImpersonationInfo>
+  </Database>
+</ConfigurationSettings>

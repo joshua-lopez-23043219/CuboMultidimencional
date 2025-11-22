@@ -1,0 +1,124 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>DataCubo21</Database>
+    <Server>DESKTOP-9VH7CLA</Server>
+    <ConnectionString>Data Source=DESKTOP-9VH7CLA;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>9DvX0OU0SUU0egyzFirqK/VciWo=8/10/2025 14:17:168/10/2025 12:14:21</TimeStamp>
+        <ID>
+          <String>Data Cubo2</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>f+DXHw6qFiPfXlN/cr25k0IEcH4=8/10/2025 12:14:558/10/2025 12:14:55</TimeStamp>
+        <ID>
+          <String>Data Cubo2</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>Qld5qfFLYULFAu8dhlQAOUcmCXE=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dimen Student Dimstudent</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>p4/I/Wdb68rYgXpPc9V37l1sId0=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Group Dimgroup</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>A9iIbgaIJJYI8wxHFAKgNLXsAOg=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Mentor Dimmentor</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>BgZfOcGk/0o/E5eDGH2UjCY/hto=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Hour Dimhour</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>/3gn5s5Pn9lA+e0+KmIu2AhMagw=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Notes Dimnotes</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>xaaF78SE/WO9QVIfeFBaJIcRjoQ=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Subject Dimsubject</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>jEVJxGGUjQr0q0suUlQetOs3tMs=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Teacher Dimteacher</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>5eEc8rvVMq0YPVmRl/0tlbpV1tQ=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Dim Time Dimtime</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>o1hQUXE2HwXkzTThqss6g8rSsq0=8/10/2025 14:17:168/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Fact Registration Dimfactregistration</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>Ud7Fll6nRi9PvB3Jk44WeUGZ+jw=8/10/2025 14:17:168/10/2025 12:15:39cJeWuKrWY/o59xpSHIwRKXY9O2Q=8/10/2025 12:15:408/10/2025 12:15:39</TimeStamp>
+        <ID>
+          <String>Data Cubo2</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Role</Type>
+        <TimeStamp>jU5IP94B7WONEWFrAHF2o0ZgnKM=2/11/2025 03:23:088/10/2025 14:14:48</TimeStamp>
+        <ID>
+          <String>Role</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>xc54vABFBTTxYTQEOzou6/U3nVY=2/11/2025 03:23:088/10/2025 08:05:54</TimeStamp>
+      <ID>
+        <String>DataCubo21</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-11-17T05:50:39.783333Z</LastDeployed>
+</DeploymentSnapshot>

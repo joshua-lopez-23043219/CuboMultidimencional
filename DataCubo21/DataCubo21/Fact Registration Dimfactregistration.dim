@@ -1,0 +1,321 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="6d2e9f6d-fe9a-4d20-9227-9751675f4402" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Registration Dimfactregistration</ID>
+  <Name>Fact Registration Dimfactregistration</Name>
+  <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2406" scrolltop="-6341" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8220" y="17392" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="factRegistration_dimfactregistration" left="-209" top="-53" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3369" height="4710" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000290d000066120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_factRegistration_dimfactregistration" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2406</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6341</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-209</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-53</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="d4a3b866-626d-4c1a-95b1-bd71e752ca19">
+    <DataSourceViewID>Data Cubo2</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="7e26022b-3a61-4084-88bb-421495d6fd43">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <DimensionPermissions>
+    <DimensionPermission dwd:design-time-name="ae51cd61-4832-45f6-9ba4-83dbadfd46f0">
+      <ID>DimensionPermission</ID>
+      <Name>DimensionPermission</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <RoleID>Role</RoleID>
+      <ReadDefinition>Allowed</ReadDefinition>
+      <Read>Allowed</Read>
+    </DimensionPermission>
+  </DimensionPermissions>
+  <Attributes>
+    <Attribute dwd:design-time-name="934665b4-638e-496b-bd71-1ed6d5cc916c">
+      <ID>Id</ID>
+      <Name>Id</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c744b76f-5b26-4624-8f4e-d8a74806c01a">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c3619b39-d645-40da-8480-d1a002d83b01">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="f10848b5-9a3f-4d5a-ac86-2e8f854f92f6">
+          <AttributeID>Dim Group Id Id</AttributeID>
+          <Name>Dim Group Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="2772777d-ba53-4d5d-ac11-11a0d04f2e79">
+          <AttributeID>Dim Time Id Id</AttributeID>
+          <Name>Dim Time Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="02b9bbc5-54cb-41f2-b6fc-de9de00404b9">
+          <AttributeID>Dim Student Id Id</AttributeID>
+          <Name>Dim Student Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e8d27a76-b6b3-40f7-bb2b-9db47f18b4c3">
+          <AttributeID>Dim Notes Id Id</AttributeID>
+          <Name>Dim Notes Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d59d215b-b7b8-406c-a3b2-6959273c19cc">
+          <AttributeID>Dim Teacher Id Id</AttributeID>
+          <Name>Dim Teacher Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c00e406e-441a-46a3-8fa3-b2d9e71823d7">
+          <AttributeID>Dim Subject Id Id</AttributeID>
+          <Name>Dim Subject Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="464ade2c-1d4b-4f19-bd28-861b63de97d5">
+          <AttributeID>Dim Mentor Id Id</AttributeID>
+          <Name>Dim Mentor Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cd560e26-dc25-4c1b-9298-953a9beb5720">
+          <AttributeID>Dim Hour Id Id</AttributeID>
+          <Name>Dim Hour Id Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="811a8596-e9d5-4f32-8d0b-1e178d914d85">
+          <AttributeID>Code Registration</AttributeID>
+          <Name>Code Registration</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="53a85360-831f-427a-a418-8eee91f9b845">
+          <AttributeID>Count Registration</AttributeID>
+          <Name>Count Registration</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3e18c12f-b2e2-4a17-952b-1a011fcdc628">
+      <ID>Dim Group Id Id</ID>
+      <Name>Dim Group Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e568bf11-d52c-4ae9-b629-c94b774cf627">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3d5d5eb1-a6ac-4d3f-802f-cd3b5965972f">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimGroupId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d4391cf1-f984-499f-b2d8-695ef1f927eb">
+      <ID>Dim Time Id Id</ID>
+      <Name>Dim Time Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="29dac571-72e3-485b-a599-6fecaa1b1d79">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="569b75cb-7b33-44a3-9a76-fa3545df2930">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimTimeId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f42ddec4-7182-4159-960a-0f257613b938">
+      <ID>Dim Student Id Id</ID>
+      <Name>Dim Student Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2b500a28-4ba4-48c8-b235-41f61af1a2c6">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a097d81c-993c-4d2a-b3b4-a6e55373fd4d">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimStudentId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="48e503bc-0657-42ef-9a3f-2913fac5da2a">
+      <ID>Dim Notes Id Id</ID>
+      <Name>Dim Notes Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f5e14ee6-3ad8-4aa8-b155-f5f6e53af3ac">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="56b949c6-fdb5-40f3-9dbe-b7f96f9c95b5">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimNotesId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fe03609c-2be7-4c50-ba92-ca76a98db4df">
+      <ID>Dim Teacher Id Id</ID>
+      <Name>Dim Teacher Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9a4f06b9-4c13-44db-bbf7-e050f5929ef1">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3f9732c9-e429-47cf-8bff-9b75e628102a">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimTeacherId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="be08b9ad-8845-47e3-b216-810304e3d67a">
+      <ID>Dim Subject Id Id</ID>
+      <Name>Dim Subject Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2687d267-0b8c-4d76-a897-4dd3dcbb2f5a">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d8495dde-ee1a-4335-a97a-40dad5a5c95f">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimSubjectId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0934ca6d-c7dd-44d1-89fe-e45fbfc464ac">
+      <ID>Dim Mentor Id Id</ID>
+      <Name>Dim Mentor Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="179fdb7a-ea3d-4cf3-8cce-00c5d6a2d534">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8b80782c-9f7a-4225-bfca-2963f2b02390">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimMentorId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5afeadc2-60ca-4b03-911a-dde540c3d971">
+      <ID>Dim Hour Id Id</ID>
+      <Name>Dim Hour Id Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1adbf138-42b8-4905-ba9b-2a8fd1d0e7b2">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c3c2d35d-fafb-413c-8c20-3b52edce55ca">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>DimHourId_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="42dba8a8-209a-4b56-8f23-0119bc840102">
+      <ID>Code Registration</ID>
+      <Name>Code Registration</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ce93ed62-5bb0-44f4-ac44-bbb21443a33c">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d676799c-b45c-4d94-9af8-ee9c8d60d13f">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>CodeRegistration</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="37ef7559-146a-4637-8234-b6e64b378718">
+      <ID>Count Registration</ID>
+      <Name>Count Registration</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8c415ea1-675d-4154-befa-efe7821512ea">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="320384c9-c764-4c1b-aae8-ad2d4a80bbde">
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            <ColumnID>CountRegistration</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

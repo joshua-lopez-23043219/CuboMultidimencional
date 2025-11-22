@@ -1,0 +1,185 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="ee687140-e234-4aff-a8af-02a8952bc490" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Data Cubo2</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Dimen Student Dimstudent</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="490c0110-22ef-4052-a622-13283e599a87">
+          <ID>Dimen Student Dimstudent</ID>
+          <Name>Dimen Student Dimstudent</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="50ed73b6-606c-4d08-a60f-4c4876d5cee2">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Group Dimgroup</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="d15622fa-4cab-4d35-b336-b7c39a851417">
+          <ID>Dim Group Dimgroup</ID>
+          <Name>Dim Group Dimgroup</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="8ba68529-0214-4b25-86e0-2866111e308d">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimGroup_dimgroup</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Mentor Dimmentor</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="4f11ea1f-ac23-4bb7-a097-8dc30500361a">
+          <ID>Dim Mentor Dimmentor</ID>
+          <Name>Dim Mentor Dimmentor</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="bcd2f53b-6ef2-4eb3-a54b-0129b3d3c065">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Hour Dimhour</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="846f1fcd-116b-411e-9288-cd01313c9d26">
+          <ID>Dim Hour Dimhour</ID>
+          <Name>Dim Hour Dimhour</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="bcf4c617-70a2-4b4c-983c-72939ed1e747">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimHour_dimhour</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Notes Dimnotes</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="88beacad-6e2e-4539-8baa-9051a92963ad">
+          <ID>Dim Notes Dimnotes</ID>
+          <Name>Dim Notes Dimnotes</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="3c5a23f9-be3e-4032-b84b-2eadbc2566e8">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimNotes_dimnotes</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Subject Dimsubject</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="88de31b2-374f-454f-9ba9-590e131621ff">
+          <ID>Dim Subject Dimsubject</ID>
+          <Name>Dim Subject Dimsubject</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="01c67d66-fa5f-473d-ba87-1d082946c9f0">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimSubject_dimsubject</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Teacher Dimteacher</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="5084f151-5402-4ca5-b0a1-61604c57d2a3">
+          <ID>Dim Teacher Dimteacher</ID>
+          <Name>Dim Teacher Dimteacher</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="f8fe4460-26c2-4315-90ac-408abf99c6bb">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimTeacher_dimteacher</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Dim Time Dimtime</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="b903eb9e-73b8-41c0-9744-908c775f45fd">
+          <ID>Dim Time Dimtime</ID>
+          <Name>Dim Time Dimtime</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="2aba9415-8b46-4656-b813-042fb193f47f">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_dimTime_dimtime</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Fact Registration Dimfactregistration</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="86ab725b-c2ef-4282-bc1b-ea08cc18f53a">
+          <ID>Fact Registration Dimfactregistration</ID>
+          <Name>Fact Registration Dimfactregistration</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="be856e49-6631-4b92-b76e-d494dd2927ae">
+            <DataSourceViewID>Data Cubo2</DataSourceViewID>
+            <TableID>dbo_factRegistration_dimfactregistration</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

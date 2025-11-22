@@ -1,0 +1,501 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="744f503c-9505-44d2-b509-f964219ad827" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Data Cubo2</ID>
+  <Name>Data Cubo2</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Data Cubo2</DataSourceID>
+  <Schema>
+    <xs:schema id="Data_x0020_Cubo2" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Data_x0020_Cubo2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="b6d90451-092f-463c-975b-f9f27fded655">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_dimenStudent_dimstudent" msprop:DbTableName="dimenStudent_dimstudent" msprop:FriendlyName="dimenStudent_dimstudent" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="57f962e7-5eb6-44f6-b4aa-e96b669ad630">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="d69d0545-cdd6-4737-b447-a05154dd3392" type="xs:long" />
+                  <xs:element name="CodeStudent" msprop:FriendlyName="CodeStudent" msprop:DbColumnName="CodeStudent" msprop:design-time-name="643cc112-f8c1-4f8d-8c87-05c23a62142e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FirstNameStudent" msprop:FriendlyName="FirstNameStudent" msprop:DbColumnName="FirstNameStudent" msprop:design-time-name="30109760-8042-4bac-b7d6-08fdbca91c91" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondNameStudent" msprop:FriendlyName="SecondNameStudent" msprop:DbColumnName="SecondNameStudent" msprop:design-time-name="e42027e1-3fd3-4929-a91a-24c1c5e2852c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="firstLastName" msprop:FriendlyName="firstLastName" msprop:DbColumnName="firstLastName" msprop:design-time-name="1c1b070f-308f-441e-9a77-63fd529410fc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondLastName" msprop:FriendlyName="SecondLastName" msprop:DbColumnName="SecondLastName" msprop:design-time-name="1b1721f4-d3e1-43ff-a79b-cc9758c1f84c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="GenderStudent" msprop:FriendlyName="GenderStudent" msprop:DbColumnName="GenderStudent" msprop:design-time-name="67359ea5-cc48-408b-8bb7-1fedc74480ab" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BirthDate" msprop:FriendlyName="BirthDate" msprop:DbColumnName="BirthDate" msprop:design-time-name="17b3f610-efcb-4897-a703-586aedfd1f8e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ModeRegistration" msprop:FriendlyName="ModeRegistration" msprop:DbColumnName="ModeRegistration" msprop:design-time-name="9ccf5f20-a905-4334-8d70-d5384bf3b00d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="LevelRegistration" msprop:FriendlyName="LevelRegistration" msprop:DbColumnName="LevelRegistration" msprop:design-time-name="486b5e81-9add-4e24-ab5e-5652c262d9ef" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimGroup_dimgroup" msprop:DbTableName="dimGroup_dimgroup" msprop:FriendlyName="dimGroup_dimgroup" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b53154a6-fbc9-4fdd-839c-d830b38a4dd9">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="9a17d598-3f81-44b7-b493-7ba7bee0e187" type="xs:long" />
+                  <xs:element name="CodeGroup" msprop:FriendlyName="CodeGroup" msprop:DbColumnName="CodeGroup" msprop:design-time-name="163e0149-680c-4ace-8a10-07dbba1f3b7c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="LeverGroup" msprop:FriendlyName="LeverGroup" msprop:DbColumnName="LeverGroup" msprop:design-time-name="61fef3f8-969c-4f3a-9023-6185af92075c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SectionGroup" msprop:FriendlyName="SectionGroup" msprop:DbColumnName="SectionGroup" msprop:design-time-name="4052ce77-6f9a-4ea5-9ab0-ab4a28de957b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimHour_dimhour" msprop:DbTableName="dimHour_dimhour" msprop:FriendlyName="dimHour_dimhour" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="97a340d7-ce61-4804-a728-7c1a1a70bc75">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="9218acae-a51b-4559-8f02-c8e7b8c9cd00" type="xs:long" />
+                  <xs:element name="HourValue" msprop:FriendlyName="HourValue" msprop:DbColumnName="HourValue" msprop:design-time-name="0ae7d6f0-b627-4c5d-b88e-e7b3d80293a7" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Shift" msprop:FriendlyName="Shift" msprop:DbColumnName="Shift" msprop:design-time-name="92024307-1a53-4d9f-aafe-3688735bc2c1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SlotLabel" msprop:FriendlyName="SlotLabel" msprop:DbColumnName="SlotLabel" msprop:design-time-name="cfaf4c6d-9032-42cc-b064-e7d036beb856" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimMentor_dimmentor" msprop:DbTableName="dimMentor_dimmentor" msprop:FriendlyName="dimMentor_dimmentor" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0d3c1847-4b3c-4c07-9a23-ccba40c883fb">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="62e3f3ac-633e-46dc-b9ed-463feea36d4c" type="xs:long" />
+                  <xs:element name="CodeMentor" msprop:FriendlyName="CodeMentor" msprop:DbColumnName="CodeMentor" msprop:design-time-name="9d21adbc-1149-4cb7-8d2b-47b21f05f301" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FirstNameMentor" msprop:FriendlyName="FirstNameMentor" msprop:DbColumnName="FirstNameMentor" msprop:design-time-name="649380ca-4786-443a-8271-249656b1d24d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondNameMentor" msprop:FriendlyName="SecondNameMentor" msprop:DbColumnName="SecondNameMentor" msprop:design-time-name="f6248337-b92c-4cd0-acc4-2a4b35339102" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="firstLastName" msprop:FriendlyName="firstLastName" msprop:DbColumnName="firstLastName" msprop:design-time-name="bc0acfc5-7fa0-4f9f-acc7-209d50e3baa1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondLastName" msprop:FriendlyName="SecondLastName" msprop:DbColumnName="SecondLastName" msprop:design-time-name="d23ede71-aaea-4bc6-b8b7-2560a8f02bcb" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="BirthDate" msprop:FriendlyName="BirthDate" msprop:DbColumnName="BirthDate" msprop:design-time-name="d2e8959d-99cd-4ed3-8a5f-19c0176af2ac" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="AddressMentor" msprop:FriendlyName="AddressMentor" msprop:DbColumnName="AddressMentor" msprop:design-time-name="f7688441-3a45-4eda-8494-5223ef640529" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimNotes_dimnotes" msprop:DbTableName="dimNotes_dimnotes" msprop:FriendlyName="dimNotes_dimnotes" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="08738fed-5c0c-418b-af35-4a1c2c1d7881">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="7bbee60c-ce96-44e9-b300-e690fdf85637" type="xs:long" />
+                  <xs:element name="FirstPartial" msprop:FriendlyName="FirstPartial" msprop:DbColumnName="FirstPartial" msprop:design-time-name="aee4a72b-59e4-44f1-aefa-8286fa52def2" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondPartial" msprop:FriendlyName="SecondPartial" msprop:DbColumnName="SecondPartial" msprop:design-time-name="227f232d-1ef3-4d02-93e6-cae17981b138" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FirstSemester" msprop:FriendlyName="FirstSemester" msprop:DbColumnName="FirstSemester" msprop:design-time-name="335214a7-00cb-4f34-8f83-4f6a2c6ee4bc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ThirdPartial" msprop:FriendlyName="ThirdPartial" msprop:DbColumnName="ThirdPartial" msprop:design-time-name="ef852040-6dff-4018-b421-d42903d68700" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="QuarterPartial" msprop:FriendlyName="QuarterPartial" msprop:DbColumnName="QuarterPartial" msprop:design-time-name="f6d07469-f390-4abf-a790-83e318933172" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondSemester" msprop:FriendlyName="SecondSemester" msprop:DbColumnName="SecondSemester" msprop:design-time-name="e2281cb6-ad09-4757-b10a-c5124f15720f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FinalGrade" msprop:FriendlyName="FinalGrade" msprop:DbColumnName="FinalGrade" msprop:design-time-name="696d30bd-9f91-402d-95f7-b1ce8a45f5c0" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SpecialNote" msprop:FriendlyName="SpecialNote" msprop:DbColumnName="SpecialNote" msprop:design-time-name="5e54a5f1-7fae-42e6-868b-1e4a1989fc60" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimSubject_dimsubject" msprop:DbTableName="dimSubject_dimsubject" msprop:FriendlyName="dimSubject_dimsubject" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b6f05e78-16a7-44c9-9285-8cb1b6707678">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="874cf811-c7c7-4acc-ae7e-a592f782bbb6" type="xs:long" />
+                  <xs:element name="CodeSubject" msprop:FriendlyName="CodeSubject" msprop:DbColumnName="CodeSubject" msprop:design-time-name="ee2f9231-aa79-4985-90ad-a03be1c01806" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NameSubject" msprop:FriendlyName="NameSubject" msprop:DbColumnName="NameSubject" msprop:design-time-name="69ea15f6-e548-405e-b26e-d09656154487" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimTeacher_dimteacher" msprop:DbTableName="dimTeacher_dimteacher" msprop:FriendlyName="dimTeacher_dimteacher" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ce3ddfad-9cd8-4c51-9ad1-b1a68ac6c9f5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="49183cdb-a5e2-497c-8600-86f223acf3c0" type="xs:long" />
+                  <xs:element name="CodeTeacher" msprop:FriendlyName="CodeTeacher" msprop:DbColumnName="CodeTeacher" msprop:design-time-name="593e958e-c0c4-4894-9955-ad0f56946bd8" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FirstNameTeacher" msprop:FriendlyName="FirstNameTeacher" msprop:DbColumnName="FirstNameTeacher" msprop:design-time-name="a8198c9c-e91a-4642-9d4b-53d79b464b98" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="SecondLastName" msprop:FriendlyName="SecondLastName" msprop:DbColumnName="SecondLastName" msprop:design-time-name="3f7c9bd0-9f9c-4878-919c-5841060bf2ab" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PhoneTeacher" msprop:FriendlyName="PhoneTeacher" msprop:DbColumnName="PhoneTeacher" msprop:design-time-name="a8a403ad-8e8b-4998-8d3f-9840593ffdc9" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Specialization" msprop:FriendlyName="Specialization" msprop:DbColumnName="Specialization" msprop:design-time-name="259f8589-86fc-4fd3-a4b4-2189f38aba75" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dimTime_dimtime" msprop:DbTableName="dimTime_dimtime" msprop:FriendlyName="dimTime_dimtime" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="0049a4e9-1ba4-4adc-9143-b06e9db723ad">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="2230b2f3-2f25-47c2-8f5d-7428d68304e4" type="xs:long" />
+                  <xs:element name="Date" msprop:FriendlyName="Date" msprop:DbColumnName="Date" msprop:design-time-name="6f3bfca9-8909-4b8e-a28f-729a4dea05b5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Day" msprop:FriendlyName="Day" msprop:DbColumnName="Day" msprop:design-time-name="26853032-6f2c-4a1f-a956-a6bec14ba33e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Month" msprop:FriendlyName="Month" msprop:DbColumnName="Month" msprop:design-time-name="6d7603e8-23d0-4ee0-a254-4c0107fe356c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Year" msprop:FriendlyName="Year" msprop:DbColumnName="Year" msprop:design-time-name="ab89677d-7885-42c2-b756-946a69ca4608" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Week" msprop:FriendlyName="Week" msprop:DbColumnName="Week" msprop:design-time-name="34ee49e4-dc85-46bc-8d6e-b1d501f452b5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_factRegistration_dimfactregistration" msprop:DbTableName="factRegistration_dimfactregistration" msprop:FriendlyName="factRegistration_dimfactregistration" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="f2cf65c6-8850-4d8c-8c6c-5b660ffa8585">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id" msprop:DbColumnName="id" msprop:design-time-name="6e337182-ad94-4fdb-aee0-cfd1c338f5bc" type="xs:long" />
+                  <xs:element name="CodeRegistration" msprop:FriendlyName="CodeRegistration" msprop:DbColumnName="CodeRegistration" msprop:design-time-name="d7a54223-a09a-4188-8523-32256731fbed" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CountRegistration" msprop:FriendlyName="CountRegistration" msprop:DbColumnName="CountRegistration" msprop:design-time-name="57037588-58ab-49f0-98a2-400a0c1a1717" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DimGroupId_id" msprop:FriendlyName="DimGroupId_id" msprop:DbColumnName="DimGroupId_id" msprop:design-time-name="4d61cfd7-29f2-4a5d-800c-999d4ccebef2" type="xs:long" />
+                  <xs:element name="DimMentorId_id" msprop:FriendlyName="DimMentorId_id" msprop:DbColumnName="DimMentorId_id" msprop:design-time-name="511447d7-a241-4539-a0dc-0a9750937f92" type="xs:long" />
+                  <xs:element name="DimNotesId_id" msprop:FriendlyName="DimNotesId_id" msprop:DbColumnName="DimNotesId_id" msprop:design-time-name="3be29475-ecd7-4418-a66a-e4911b825894" type="xs:long" />
+                  <xs:element name="DimStudentId_id" msprop:FriendlyName="DimStudentId_id" msprop:DbColumnName="DimStudentId_id" msprop:design-time-name="54f80890-836b-4bbb-aeac-c82539dc96cc" type="xs:long" />
+                  <xs:element name="DimSubjectId_id" msprop:FriendlyName="DimSubjectId_id" msprop:DbColumnName="DimSubjectId_id" msprop:design-time-name="abce3567-7513-4d4d-b022-c35f31c8470c" type="xs:long" />
+                  <xs:element name="DimTimeId_id" msprop:FriendlyName="DimTimeId_id" msprop:DbColumnName="DimTimeId_id" msprop:design-time-name="a637d13f-8b88-4736-9a3f-46f96ffdda8c" type="xs:long" />
+                  <xs:element name="DimTeacherId_id" msprop:FriendlyName="DimTeacherId_id" msprop:DbColumnName="DimTeacherId_id" msprop:design-time-name="9563158d-a509-424b-95e5-ec1476bdb087" type="xs:long" />
+                  <xs:element name="DimHourId_id" msprop:FriendlyName="DimHourId_id" msprop:DbColumnName="DimHourId_id" msprop:design-time-name="c5676da0-175e-4040-833e-b9fc7edc3f34" type="xs:long" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimenStudent_dimstudent" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimGroup_dimgroup_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimGroup_dimgroup" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimHour_dimhour_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimHour_dimhour" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimMentor_dimmentor_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimMentor_dimmentor" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimNotes_dimnotes_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimNotes_dimnotes" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimSubject_dimsubject_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimSubject_dimsubject" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimTeacher_dimteacher_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimTeacher_dimteacher" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_dimTime_dimtime_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dimTime_dimtime" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:unique name="dbo_factRegistration_dimfactregistration_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="id" />
+        </xs:unique>
+        <xs:keyref name="factRegistration_dimfactregistration_DimHourId_id_fk_dimHour_dimhour_id" refer="dbo_dimHour_dimhour_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimHourId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimMentorId_id_fk_dimMentor_dimmentor_id" refer="dbo_dimMentor_dimmentor_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimMentorId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimSubjectId_id_fk_dimSubject_dimsubject_id" refer="dbo_dimSubject_dimsubject_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimSubjectId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimTeacherId_id_fk_dimTeacher_dimteacher_id" refer="dbo_dimTeacher_dimteacher_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimTeacherId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimNotesId_id_fk_dimNotes_dimnotes_id" refer="dbo_dimNotes_dimnotes_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimNotesId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimStudentId_id_fk_dimenStudent_dimstudent_id" refer="Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimStudentId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimTimeId_id_fk_dimTime_dimtime_id" refer="dbo_dimTime_dimtime_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimTimeId_id" />
+        </xs:keyref>
+        <xs:keyref name="factRegistration_dimfactregistration_DimGroupId_id_fk_dimGroup_dimgroup_id" refer="dbo_dimGroup_dimgroup_Constraint1">
+          <xs:selector xpath=".//dbo_factRegistration_dimfactregistration" />
+          <xs:field xpath="DimGroupId_id" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Data_x0020_Cubo2 xmlns="" />
+  </Schema>
+</DataSourceView>

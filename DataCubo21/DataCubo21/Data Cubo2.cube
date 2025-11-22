@@ -1,0 +1,1149 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="aac79860-0329-4a14-8366-0d6d0cb455be" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Data Cubo2</ID>
+  <Name>Data Cubo2</Name>
+  <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="36" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2344" scrolltop="4436" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="85" x="20779" y="17392" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="factRegistration_dimfactregistration" left="5420" top="9076" logicalid="18" controlid="1" masterid="0" hint1="0" hint2="0" width="3369" height="4710" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000290d000066120000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_factRegistration_dimfactregistration" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimMentor_dimmentor" left="6821" top="4288" logicalid="19" controlid="2" masterid="0" hint1="0" hint2="0" width="3687" height="3651" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000670e0000430e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimMentor_dimmentor" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimGroup_dimgroup" left="3464" top="15709" logicalid="20" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000c0080000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimGroup_dimgroup" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimSubject_dimsubject" left="3321" top="5671" logicalid="21" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="1887" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00005f070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimSubject_dimsubject" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimTime_dimtime" left="1458" top="11463" logicalid="22" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="2946" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000820b0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimTime_dimtime" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimNotes_dimnotes" left="10184" top="11424" logicalid="23" controlid="6" masterid="0" hint1="0" hint2="0" width="3263" height="4004" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bf0c0000a40f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimNotes_dimnotes" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimTeacher_dimteacher" left="6964" top="15493" logicalid="24" controlid="7" masterid="0" hint1="0" hint2="0" width="3457" height="2946" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000810d0000820b0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimTeacher_dimteacher" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimenStudent_dimstudent" left="11189" top="6051" logicalid="25" controlid="8" masterid="0" hint1="0" hint2="0" width="3775" height="4357" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bf0e000005110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimenStudent_dimstudent" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimHour_dimhour" left="1349" top="8614" logicalid="26" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000c0080000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimHour_dimhour" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5665" top="13486" logicalid="27" controlid="10" masterid="0" hint1="0" hint2="0" width="799" height="2723" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimGroupId_id_fk_dimGroup_dimgroup_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="1" sourceattachpoint="8" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6064" y="15709" />
+              <point x="6064" y="14748" />
+              <point x="6004" y="14748" />
+              <point x="6004" y="13786" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4158" top="11437" logicalid="28" controlid="11" masterid="0" hint1="0" hint2="0" width="1562" height="844" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimTimeId_id_fk_dimTime_dimtime_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="1" sourceattachpoint="11" destattachpoint="20" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="4458" y="11836" />
+              <point x="4939" y="11836" />
+              <point x="4939" y="11981" />
+              <point x="5420" y="11981" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8489" top="7830" logicalid="29" controlid="12" masterid="0" hint1="0" hint2="0" width="3000" height="2801" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimStudentId_id_fk_dimenStudent_dimstudent_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="1" sourceattachpoint="20" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11189" y="8229" />
+              <point x="9989" y="8229" />
+              <point x="9989" y="10331" />
+              <point x="8789" y="10331" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8489" top="12231" logicalid="30" controlid="13" masterid="0" hint1="0" hint2="0" width="1995" height="1045" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimNotesId_id_fk_dimNotes_dimnotes_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="1" sourceattachpoint="14" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10184" y="12876" />
+              <point x="9784" y="12876" />
+              <point x="9784" y="12531" />
+              <point x="8789" y="12531" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7743" top="13486" logicalid="31" controlid="14" masterid="0" hint1="0" hint2="0" width="799" height="2507" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimTeacherId_id_fk_dimTeacher_dimteacher_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="1" sourceattachpoint="2" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="8142" y="15493" />
+              <point x="8142" y="14857" />
+              <point x="8204" y="14857" />
+              <point x="8204" y="13786" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5522" top="7059" logicalid="32" controlid="15" masterid="0" hint1="0" hint2="0" width="799" height="2317" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimSubjectId_id_fk_dimSubject_dimsubject_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="1" sourceattachpoint="9" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5921" y="7558" />
+              <point x="5921" y="8317" />
+              <point x="6004" y="8317" />
+              <point x="6004" y="9076" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6615" top="7440" logicalid="33" controlid="16" masterid="0" hint1="0" hint2="0" width="799" height="1936" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimMentorId_id_fk_dimMentor_dimmentor_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="1" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7014" y="7939" />
+              <point x="7014" y="8507" />
+              <point x="7104" y="8507" />
+              <point x="7104" y="9076" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="4049" top="8785" logicalid="34" controlid="17" masterid="0" hint1="0" hint2="0" width="1671" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[factRegistration_dimfactregistration_DimHourId_id_fk_dimHour_dimhour_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="1" sourceattachpoint="11" destattachpoint="10" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="4349" y="9184" />
+              <point x="4884" y="9184" />
+              <point x="4884" y="9231" />
+              <point x="5420" y="9231" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2344</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>4436</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>1349</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>4288</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>85</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="c8fe0957-fe21-4685-878f-e8f52970f384">
+      <ID>Dimen Student Dimstudent</ID>
+      <Name>Dimen Student Dimstudent</Name>
+      <DimensionID>Dimen Student Dimstudent</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="479c8b4f-83be-4d96-a196-aff83cb54a4d">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="56cf4de9-689a-440d-a6f0-a2560d61dc83">
+          <AttributeID>Code Student</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="69bac756-1c3d-42aa-8e1e-69e19c737892">
+          <AttributeID>First Name Student</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="20d383ca-80cc-40bb-9d0b-99d4fb7730c6">
+          <AttributeID>Second Name Student</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="afb9e83a-0bf8-490f-8553-0d2dbe554a0f">
+          <AttributeID>First Last Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0aae0fb8-1046-430d-92c3-59170cf608de">
+          <AttributeID>Second Last Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="467322d8-ec24-4481-ab14-1de1085aeaaf">
+          <AttributeID>Gender Student</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ec4185ab-788d-4025-b0a3-0984a2e5c295">
+          <AttributeID>Birth Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fcf9624e-1c0c-4ba6-b5d4-3ba1755d8cff">
+          <AttributeID>Mode Registration</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c6c6d8eb-71da-434e-9f00-bfc432e9cd59">
+          <AttributeID>Level Registration</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="06b3d788-2ff3-413e-aa53-3ce6531105f7">
+      <ID>Dim Group Dimgroup</ID>
+      <Name>Dim Group Dimgroup</Name>
+      <DimensionID>Dim Group Dimgroup</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="45f5c891-ee77-46df-9ef1-a8567b1ad1e0">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="debaac80-9ec2-4f71-ae5e-c607b701371c">
+          <AttributeID>Code Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8ebf1321-fcc2-4411-9f00-ab1fc35c21d5">
+          <AttributeID>Lever Group</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9047eaa3-9ec7-48a3-95f6-1a119abb4c98">
+          <AttributeID>Section Group</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="7a46dfd9-6a6e-4958-b5c4-eb4d450d098c">
+      <ID>Dim Mentor Dimmentor</ID>
+      <Name>Dim Mentor Dimmentor</Name>
+      <DimensionID>Dim Mentor Dimmentor</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="100a6f2a-605b-4d17-b016-febc1e9cf3d3">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="910cc91b-f650-442c-99d8-59a9ac18281a">
+          <AttributeID>Code Mentor</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0c8e6210-710d-4455-8c9e-2ecaaec90e85">
+          <AttributeID>First Name Mentor</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cb6386bc-babd-4a41-a933-926139abf0d4">
+          <AttributeID>Second Name Mentor</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3b5e4d13-307e-4161-b652-06eadcbc067f">
+          <AttributeID>First Last Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9d1cc2bb-fdd3-4512-b8a6-8997bd06565e">
+          <AttributeID>Second Last Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="47158b19-21c4-41ba-a5d7-fe35e873aebe">
+          <AttributeID>Birth Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3e62cd51-3a94-4e1f-8cbd-85024e55fdb4">
+          <AttributeID>Address Mentor</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e7b94e23-1841-4b45-943d-3370ed8d80c0">
+      <ID>Dim Hour Dimhour</ID>
+      <Name>Dim Hour Dimhour</Name>
+      <DimensionID>Dim Hour Dimhour</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="688dfafd-60b6-46c2-92e0-551bfbfcce13">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6543dedc-9064-4330-bff4-52b117d80efd">
+          <AttributeID>Hour Value</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cc0f3250-6e17-4247-a814-70fc7a95d45b">
+          <AttributeID>Shift</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e0d43a44-d3e9-4114-a793-73fc27f91842">
+          <AttributeID>Slot Label</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="7369bdba-a12e-4d73-a0aa-105b5e5637c3">
+      <ID>Dim Notes Dimnotes</ID>
+      <Name>Dim Notes Dimnotes</Name>
+      <DimensionID>Dim Notes Dimnotes</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="842b3b8d-858c-4a07-a669-bdef81bc78eb">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="366b560c-689c-4ec2-9819-bab9da263de9">
+          <AttributeID>First Partial</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="13967292-d3fd-408b-bf4c-67f64b641f03">
+          <AttributeID>Second Partial</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="81eda804-24a9-4457-8c4e-ee7745666966">
+          <AttributeID>First Semester</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bb39d85d-0ffd-4e74-9fbe-ad803d344c23">
+          <AttributeID>Third Partial</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a2672722-04fe-4f88-a91f-c3a10f32e07f">
+          <AttributeID>Quarter Partial</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cfe91814-0c99-4c6f-a7b7-a8b006537c36">
+          <AttributeID>Second Semester</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a77a1a97-3331-4963-b640-2abe277d58c4">
+          <AttributeID>Final Grade</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b50cde25-e180-44f0-9096-cfdfb01b5561">
+          <AttributeID>Special Note</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ebeddca2-e81f-4dff-8391-0c97badbce7d">
+      <ID>Dim Subject Dimsubject</ID>
+      <Name>Dim Subject Dimsubject</Name>
+      <DimensionID>Dim Subject Dimsubject</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c87d1e8b-4e76-4a25-9077-9c075f4d192b">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2079d7bc-cfd5-478b-b98a-5e0f8f3d186b">
+          <AttributeID>Code Subject</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="986c80f1-ec02-44da-ad93-8d67ebd24023">
+          <AttributeID>Name Subject</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="83f95b55-5d00-4f8a-be4c-a4e7806ba730">
+      <ID>Dim Teacher Dimteacher</ID>
+      <Name>Dim Teacher Dimteacher</Name>
+      <DimensionID>Dim Teacher Dimteacher</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="5a78e840-d45e-443f-80c3-6b129bda06b8">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f7187d86-fd05-4b75-adce-d4e2d412ded8">
+          <AttributeID>Code Teacher</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f4769c42-28ef-46c7-b1a7-9238d31140f8">
+          <AttributeID>First Name Teacher</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="02a94cdc-d10f-40da-a864-c3d559bcdec8">
+          <AttributeID>Second Last Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b1999459-5dc6-41fd-a5b7-2f73dd541408">
+          <AttributeID>Phone Teacher</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0209c06a-9041-43cb-93f5-73b7c0bcfbca">
+          <AttributeID>Specialization</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="0ba3112a-f5b6-4cb4-b9ca-cee7090c89dd">
+      <ID>Dim Time Dimtime</ID>
+      <Name>Dim Time Dimtime</Name>
+      <DimensionID>Dim Time Dimtime</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="a4e6f1ff-d773-41e2-91a1-eea19191d8f7">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8e8de0f7-89c6-44d3-85e8-f857733169b1">
+          <AttributeID>Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e41c56ea-c7e2-4981-870b-93a6ea76b09b">
+          <AttributeID>Day</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8b5446a8-9003-4c94-8975-1511a41c6c24">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bc4597af-63d1-4548-9cd4-d1f73940c1bb">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="39b41b9a-2c31-45d0-8d9c-d1fdb2cedb45">
+          <AttributeID>Week</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="aa71f104-19ab-40a0-9264-cd58b1345533">
+      <ID>Fact Registration Dimfactregistration</ID>
+      <Name>Fact Registration Dimfactregistration</Name>
+      <DimensionID>Fact Registration Dimfactregistration</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c7a454ea-2dd7-40bc-bc7e-f858935c26c7">
+          <AttributeID>Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="303c7015-e3a8-489d-a4bc-1f8b7aef214c">
+          <AttributeID>Dim Group Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0ea31f1a-98dc-43a0-8015-51619db7bc66">
+          <AttributeID>Dim Time Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6997c353-89aa-4863-8da6-6d9c858ddf43">
+          <AttributeID>Dim Student Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="da6e3bea-9c04-4a50-916a-121a22800d9f">
+          <AttributeID>Dim Notes Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2f0584ee-bcad-423f-9921-37fcbf05a6f7">
+          <AttributeID>Dim Teacher Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d85f5d57-0506-4ac1-9d38-5a0dc11ac3cf">
+          <AttributeID>Dim Subject Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3eb319da-152d-445c-9d0b-3c8f1a02cff0">
+          <AttributeID>Dim Mentor Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5cd7b4af-ad53-4802-a924-1b25fee34838">
+          <AttributeID>Dim Hour Id Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="94bde9b5-118f-46cb-a6e0-e01e9774acd0">
+          <AttributeID>Code Registration</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ea459475-8165-4ac5-8622-596fed43e433">
+          <AttributeID>Count Registration</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <CubePermissions>
+    <CubePermission dwd:design-time-name="57ec1220-f3a0-4823-8857-13dc41adf177">
+      <ID>CubePermission</ID>
+      <Name>CubePermission</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <RoleID>Role</RoleID>
+      <Process>true</Process>
+      <ReadDefinition>Basic</ReadDefinition>
+      <Read>Allowed</Read>
+      <Write>Allowed</Write>
+      <ReadSourceData>Allowed</ReadSourceData>
+      <CellPermissions>
+        <CellPermission dwd:design-time-name="8eddef73-6086-4fef-b1bf-858c82ee7bed">
+          <Access>Read</Access>
+          <Expression></Expression>
+        </CellPermission>
+        <CellPermission dwd:design-time-name="7650aedd-8563-4ad7-8653-27d0bc5d223a">
+          <Access>ReadContingent</Access>
+          <Expression></Expression>
+        </CellPermission>
+        <CellPermission dwd:design-time-name="4e3247b0-db45-4e0b-ac41-d53ede039b5e">
+          <Access>ReadWrite</Access>
+          <Expression></Expression>
+        </CellPermission>
+      </CellPermissions>
+    </CubePermission>
+  </CubePermissions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="4aa6ef44-47ed-4e5b-83f9-a023b5484c22">
+      <ID>Dimen Student Dimstudent</ID>
+      <Name>Dimen Student Dimstudent</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="c0b0de4f-24ff-4dd4-bfc8-6b1f2d6b23a5">
+          <ID>Recuento Dimen Student Dimstudent</ID>
+          <Name>Recuento Dimen Student Dimstudent</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="aaf4e080-db1b-4c4a-bb66-87f4e5710546">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="32c35303-e663-4929-8f0c-d62dcdf01532">
+              <TableID>dbo_dimenStudent_dimstudent</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="16bfb0bb-9eeb-4599-a8b2-c2ebe3828bb3">
+          <CubeDimensionID>Dimen Student Dimstudent</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="433e27f8-f0d2-4dfd-92a1-bc6b6e67b6f9">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="438da7a5-a8bb-48e8-bcbf-817f8e895ae8">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="17ec80c7-d28f-425c-a6bf-494c933d119f">
+                    <TableID>dbo_dimenStudent_dimstudent</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="14b01160-e71a-4c0b-a84f-52ef0f60ab4f">
+      <ID>Dim Group Dimgroup</ID>
+      <Name>Dim Group Dimgroup</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="9e679f52-b4d7-49b1-bb3a-488f9445bb8a">
+          <ID>Recuento Dim Group Dimgroup</ID>
+          <Name>Recuento Dim Group Dimgroup</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="bf5e8902-e30c-439a-b3de-e220b1e32a47">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="5fe4c20a-4bce-4bab-9d2f-6f0635f8c123">
+              <TableID>dbo_dimGroup_dimgroup</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="12b04407-ea42-44c9-a8b0-79cfda55ea0a">
+          <CubeDimensionID>Dim Group Dimgroup</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="07e2ecbc-29b5-40af-8b7f-4ccb590303db">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4fd83822-797e-4b89-8373-98851a98b05d">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d5d1b6a7-588a-41f0-a263-1aea7193e1d5">
+                    <TableID>dbo_dimGroup_dimgroup</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="e6dd3d40-4252-4b23-80c8-3c0acf05ff20">
+      <ID>Dim Mentor Dimmentor</ID>
+      <Name>Dim Mentor Dimmentor</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="6388c411-014a-4fc2-a917-ff5408408def">
+          <ID>Recuento Dim Mentor Dimmentor</ID>
+          <Name>Recuento Dim Mentor Dimmentor</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="73d49488-2edb-4365-bed0-ffa8d2552a0b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="3d5e52b2-da73-47b9-9608-715cd8b1a4d7">
+              <TableID>dbo_dimMentor_dimmentor</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="f0d7c03a-c504-48e2-815a-8aac436a3336">
+          <CubeDimensionID>Dim Mentor Dimmentor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4edb932c-a358-4756-bc54-6fa5e11ee351">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="99229c02-e41b-41ad-85a9-8ae1c9825312">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7c56baa7-e6de-4312-a5ac-7c0517016e70">
+                    <TableID>dbo_dimMentor_dimmentor</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="a0ab0bec-4161-49bc-a7d1-62280e60f53f">
+      <ID>Dim Hour Dimhour</ID>
+      <Name>Dim Hour Dimhour</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="c5d19c36-1814-40ab-97ed-ffa0a78e4311">
+          <ID>Recuento Dim Hour Dimhour</ID>
+          <Name>Recuento Dim Hour Dimhour</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="44fced9b-4731-4c45-9ee9-5fbe0c08175b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="4de0d632-5662-4557-a8b1-d1056f9517cd">
+              <TableID>dbo_dimHour_dimhour</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="b3cccdd4-e2c5-4dcb-bd04-9d485bb41855">
+          <CubeDimensionID>Dim Hour Dimhour</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a42ba17c-c9f4-4463-8db2-02a71900aba0">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3d390516-8271-4ab8-94ba-759c756f8e09">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a5ad95a0-56b5-4708-bcae-b4e8e5c7fba2">
+                    <TableID>dbo_dimHour_dimhour</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="f7153a27-709e-45ab-a725-6961a614c2d2">
+      <ID>Dim Notes Dimnotes</ID>
+      <Name>Dim Notes Dimnotes</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="52c361b8-6fef-4d4d-aee2-704ee936707d">
+          <ID>Recuento Dim Notes Dimnotes</ID>
+          <Name>Recuento Dim Notes Dimnotes</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="bc7960ab-8ec3-431e-b710-761fb21b379b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="88a46570-5187-4b9e-8f5e-dcb05e850853">
+              <TableID>dbo_dimNotes_dimnotes</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="72c74e58-3f85-4cab-9b71-cca2fb417d4b">
+          <CubeDimensionID>Dim Notes Dimnotes</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f92e4f2f-40a9-466d-97d3-5cd64800afe4">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e2694216-29f3-452f-b3cc-05d4f279035f">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="0ce2e9b6-32e6-4c16-8d05-554181062f7c">
+                    <TableID>dbo_dimNotes_dimnotes</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="76983bd3-66fb-42aa-8b8d-70f598b11691">
+      <ID>Dim Subject Dimsubject</ID>
+      <Name>Dim Subject Dimsubject</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="cbddb834-1563-46e3-9a77-82af67cdb125">
+          <ID>Recuento Dim Subject Dimsubject</ID>
+          <Name>Recuento Dim Subject Dimsubject</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="54b86fc4-3639-47a7-b563-c007763b2fca">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="7dff82a0-3c36-4570-886a-69c8160fac59">
+              <TableID>dbo_dimSubject_dimsubject</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="6f936c64-8cba-4f10-92f6-86b8f58dab85">
+          <CubeDimensionID>Dim Subject Dimsubject</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="fe9d9f26-70c3-44bc-a7ac-31a2660def8d">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="720974af-66f1-47fe-91f4-bd535cae3cf7">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ac45cc4e-74e9-43c9-bd1e-eb18a563aec2">
+                    <TableID>dbo_dimSubject_dimsubject</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="7c263028-5c27-4007-8914-b4eab502379d">
+      <ID>Dim Teacher Dimteacher</ID>
+      <Name>Dim Teacher Dimteacher</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="943de46d-9bd6-46d1-a2c4-d3efcf3117b7">
+          <ID>Recuento Dim Teacher Dimteacher</ID>
+          <Name>Recuento Dim Teacher Dimteacher</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="dd5fd1fe-8dad-4e6b-9b04-2b7001ccd77b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="4be72677-a545-4282-ae90-c2d4b06ef3c0">
+              <TableID>dbo_dimTeacher_dimteacher</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="6bd80acc-3fab-4bb9-99e3-a5bb63e0cd85">
+          <CubeDimensionID>Dim Teacher Dimteacher</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c21b1ea3-9083-4d01-9744-3abcab1c8a0f">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="df4ef967-6dfd-4947-a91d-318668485868">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="96694e37-b2d8-4da9-94cb-52eb1434e8aa">
+                    <TableID>dbo_dimTeacher_dimteacher</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="2629835c-bb4b-4246-8e72-fe6962b89572">
+      <ID>Dim Time Dimtime</ID>
+      <Name>Dim Time Dimtime</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="40d717b7-1498-43cf-b63f-68244056bef9">
+          <ID>Recuento Dim Time Dimtime</ID>
+          <Name>Recuento Dim Time Dimtime</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="0f4800c8-d70f-46de-a50a-f87a3f87fee4">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="20376938-f47b-4b5f-aad3-d58f73ec239f">
+              <TableID>dbo_dimTime_dimtime</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="18087ab1-e54c-4082-9eec-0e3166fd7ad1">
+          <CubeDimensionID>Dim Time Dimtime</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="12b3faf3-478d-4843-adaf-12ac13cb1843">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ad2fd2b5-263c-47e1-b045-2a0b5afd6ade">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="27a50d82-8228-496c-889f-b4e09bb761b2">
+                    <TableID>dbo_dimTime_dimtime</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="9d927437-e8e2-4223-a651-24ce135c7512">
+      <ID>Fact Registration Dimfactregistration</ID>
+      <Name>Fact Registration Dimfactregistration</Name>
+      <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="802e4aee-adc2-49af-95c3-d52a6e8dbb72">
+          <ID>Recuento Fact Registration Dimfactregistration</ID>
+          <Name>Recuento Fact Registration Dimfactregistration</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="36eea184-5527-42e9-bf51-c8a2735bb22b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="ccf50832-bdad-49c6-be87-6b54b29bbdf5">
+              <TableID>dbo_factRegistration_dimfactregistration</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="0d6c2d72-2de3-4b76-8fa6-11ebe5b3db9a">
+          <CubeDimensionID>Fact Registration Dimfactregistration</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="322b7a5d-1f8a-4e6c-8a06-ac58d6391565">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="be8c8630-e091-48f4-9fd8-afa6f61b4c6f">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d2ba96b1-15e8-4645-b463-5001ea025d37">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7853ac7e-adcf-4e2a-ae69-d02f8d544118">
+          <CubeDimensionID>Dim Group Dimgroup</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="890126f9-b7c4-4ebe-b5af-b0d4d245095e">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2c51dd33-b436-4daa-af40-d8e00de7bbd6">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="429e8293-b5ca-4946-9219-c82e0bcf5fb9">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimGroupId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="2f43d549-0403-4e45-8236-f44bf4bbd931">
+          <CubeDimensionID>Dim Time Dimtime</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d43ae214-c4a4-47b7-8bb8-a54c74dbcbfd">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2cda8c67-be3f-43ec-8245-2ef94fe16151">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b5bdb098-d1cc-4c2f-ba5c-70a9bce8beb4">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimTimeId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ac7b0ce4-ac91-4539-901c-8af05f970c3a">
+          <CubeDimensionID>Dimen Student Dimstudent</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ec8bf868-3566-48bc-ae3c-627d8e86f5ac">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="820ab647-fed4-4c96-a355-2f5c3bb72862">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="41e8dcda-cf10-4431-b308-d25a699dc506">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimStudentId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4ebcd56e-4aba-4ed3-afd3-31397b727ff8">
+          <CubeDimensionID>Dim Notes Dimnotes</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ab3b5e2c-b914-4003-81f0-c82cf13340d6">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="24ccbf20-e6c7-49bf-96b5-c34e50f068e5">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a5cdd7a0-416b-4fc7-a76e-4db3d524066b">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimNotesId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6eebbe52-5ab3-49f3-b50d-2e50e9cf52cb">
+          <CubeDimensionID>Dim Teacher Dimteacher</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4be87b83-b1d6-409a-a21b-fbd1a6b8e4b5">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2b901579-dc5b-405c-8629-f71b7f8a2028">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="628da4d8-38e8-4271-adca-325611ab2c71">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimTeacherId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b8690b14-cd6f-4f8d-9d66-72062bcbfa0d">
+          <CubeDimensionID>Dim Subject Dimsubject</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="815ff21a-b2c4-4c0a-bd63-60190a8096bb">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4b1e2d07-7550-418d-9037-9819d840ba8b">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="2a00ba87-03dc-48bf-a8b9-8e2480c0dec3">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimSubjectId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="533d3738-e897-41fb-893d-9210ffcf2495">
+          <CubeDimensionID>Dim Mentor Dimmentor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="512aae36-379a-46bc-a15f-3bc1a3a6ae4c">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c5d11658-3b03-4770-b58e-5d4d21f952b2">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="aba7a364-a10a-4e53-bf78-8f42e964006f">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimMentorId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="8228df4d-00a3-4730-81f5-edd013f970af">
+          <CubeDimensionID>Dim Hour Dimhour</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="5a1562c4-4448-465d-b733-e260f3919f63">
+              <AttributeID>Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6b0ca7dc-5591-464d-8a0a-edfec4d17965">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="541ba707-2295-4d96-9a7d-e076a46a94b8">
+                    <TableID>dbo_factRegistration_dimfactregistration</TableID>
+                    <ColumnID>DimHourId_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="cc6644a0-5f5a-4890-82f7-60122b67a44e">
+    <DataSourceViewID>Data Cubo2</DataSourceViewID>
+  </Source>
+</Cube>

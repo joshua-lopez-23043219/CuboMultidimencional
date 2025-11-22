@@ -1,0 +1,253 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="469db34c-58ce-4634-8a76-7313e0b009e7" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Mentor Dimmentor</ID>
+  <Name>Dim Mentor Dimmentor</Name>
+  <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1709" scrolltop="-4401" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7144" y="12453" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimMentor_dimmentor" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3687" height="3651" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000670e0000430e0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimMentor_dimmentor" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1709</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4401</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="6ca57415-1e87-4771-a311-b2289e09d00b">
+    <DataSourceViewID>Data Cubo2</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="676b5258-8586-4ead-8d9a-761ff877ca3d">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <DimensionPermissions>
+    <DimensionPermission dwd:design-time-name="a5a114ae-fe47-4196-b268-61d05e1e9da1">
+      <ID>DimensionPermission</ID>
+      <Name>DimensionPermission</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <RoleID>Role</RoleID>
+      <ReadDefinition>Allowed</ReadDefinition>
+      <Read>Allowed</Read>
+    </DimensionPermission>
+  </DimensionPermissions>
+  <Attributes>
+    <Attribute dwd:design-time-name="fa901cc8-bd54-4c18-9b14-24546d193be0">
+      <ID>Id</ID>
+      <Name>Id</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="133238d3-15da-4302-ab6a-8131545e5b96">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b915b1c8-1596-42f8-b8e3-7bb49a32466c">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="4973c6c9-4cb1-4068-b25d-9058e596c6e0">
+          <AttributeID>Code Mentor</AttributeID>
+          <Name>Code Mentor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d67574d8-6fe4-4022-b7e4-e1de88b15cda">
+          <AttributeID>First Name Mentor</AttributeID>
+          <Name>First Name Mentor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c0456bf9-3e73-4106-bcde-d74d59c3879d">
+          <AttributeID>Second Name Mentor</AttributeID>
+          <Name>Second Name Mentor</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b6ed88ab-3208-488d-8d4e-5e98e8acd6f2">
+          <AttributeID>First Last Name</AttributeID>
+          <Name>First Last Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="194a7be5-1f5f-473e-96f8-630fb4342ba5">
+          <AttributeID>Second Last Name</AttributeID>
+          <Name>Second Last Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3b5c6cd5-225f-4289-90d3-782fbc06bfae">
+          <AttributeID>Birth Date</AttributeID>
+          <Name>Birth Date</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="463ffd9a-a6fe-4a0c-af0b-4d817dd45449">
+          <AttributeID>Address Mentor</AttributeID>
+          <Name>Address Mentor</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c5d08700-06ac-4660-af11-9c8af6d9790d">
+      <ID>Code Mentor</ID>
+      <Name>Code Mentor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="984255c8-6cbc-457d-967b-3fd6395fb747">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="412ab82d-26d7-44f4-b0e2-3a6d1cd4bf2f">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>CodeMentor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3dae795c-5f4e-4eb8-9471-9bd076ef01f2">
+      <ID>First Name Mentor</ID>
+      <Name>First Name Mentor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e7f285f2-7340-4d26-ac7d-9fc164395a5a">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="aaa1f869-8f96-49f4-a367-f6177d466748">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>FirstNameMentor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="444dc496-39a0-4b23-9bd3-e7e0f5e2d43f">
+      <ID>Second Name Mentor</ID>
+      <Name>Second Name Mentor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3b701736-23df-4882-80f0-37e6c26619b7">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2e3a3da6-38a1-41ea-b904-0551e98a67e4">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>SecondNameMentor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="696a8a1c-9e76-4625-a4b3-7ed0918ef6f1">
+      <ID>First Last Name</ID>
+      <Name>First Last Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="339e2f61-46b4-4802-82a3-643bbd611ddc">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bb5ef042-9883-4d67-8088-34576aa82e02">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>firstLastName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="706e809e-5693-4e6b-aa82-74507578f566">
+      <ID>Second Last Name</ID>
+      <Name>Second Last Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ae0ffff8-4848-45e3-80a0-68352196fb05">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fb33abd3-c0bd-4b04-a35e-909e397fa189">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>SecondLastName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="7e72a1c5-528b-49e4-837e-92d5243cedd1">
+      <ID>Birth Date</ID>
+      <Name>Birth Date</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0bd750ff-b196-4e7f-a3fe-33a149991a40">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6cbba282-4799-479c-bb0a-61aaedaad50c">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>BirthDate</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b25c5e15-97d3-4320-9dc3-2f13af152883">
+      <ID>Address Mentor</ID>
+      <Name>Address Mentor</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a207187b-b822-46e2-a464-3c36c11d96e6">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3ec21891-d6e5-4c99-8abd-07363e7f4a55">
+            <TableID>dbo_dimMentor_dimmentor</TableID>
+            <ColumnID>AddressMentor</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

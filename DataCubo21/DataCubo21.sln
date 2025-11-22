@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "DataCubo21", "DataCubo21\DataCubo21.dwproj", "{D454EDC7-E082-29CE-3186-FDE1741FAF3E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D454EDC7-E082-29CE-3186-FDE1741FAF3E}.Development|Default.ActiveCfg = Development
+		{D454EDC7-E082-29CE-3186-FDE1741FAF3E}.Development|Default.Build.0 = Development
+		{D454EDC7-E082-29CE-3186-FDE1741FAF3E}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA39EF9C-1CF7-4537-938D-2380736D59E9}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,293 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8fc08a89-9a56-42db-9ac9-267407f255c4" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dimen Student Dimstudent</ID>
+  <Name>Dimen Student Dimstudent</Name>
+  <CreatedTimestamp>0001-01-01T06:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T06:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1665" scrolltop="-4048" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7144" y="12453" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dimenStudent_dimstudent" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3775" height="4357" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bf0e000005110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_dimenStudent_dimstudent" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1665</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4048</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T06:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="248fd41a-fe52-4764-9e0e-ecdfea2f1834">
+    <DataSourceViewID>Data Cubo2</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="d78cf94f-62e4-40cd-9a46-4593aec3b0d2">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <DimensionPermissions>
+    <DimensionPermission dwd:design-time-name="cc9c03df-c619-4f39-a9d3-015182e39898">
+      <ID>DimensionPermission</ID>
+      <Name>DimensionPermission</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <RoleID>Role</RoleID>
+      <ReadDefinition>Allowed</ReadDefinition>
+      <Read>Allowed</Read>
+    </DimensionPermission>
+  </DimensionPermissions>
+  <Attributes>
+    <Attribute dwd:design-time-name="bc81b322-8f8c-46e0-8994-fd2d9e335c94">
+      <ID>Id</ID>
+      <Name>Id</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8472ac7c-524b-4d27-9266-b8ed7d30d670">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e24a0e8f-40dd-4e1f-b2be-2defad287866">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="ef887bad-019d-476f-8df6-207cc3a434ad">
+          <AttributeID>Code Student</AttributeID>
+          <Name>Code Student</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="159b074a-e0fc-45e1-80ab-8b88a52f0d9a">
+          <AttributeID>First Name Student</AttributeID>
+          <Name>First Name Student</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="063e1436-c141-42be-a96b-6d6ce2d56106">
+          <AttributeID>Second Name Student</AttributeID>
+          <Name>Second Name Student</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e21c4c61-428c-4e0b-a217-4781d16a46aa">
+          <AttributeID>First Last Name</AttributeID>
+          <Name>First Last Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f46f861b-3c52-4045-8ecf-bef8bcff6089">
+          <AttributeID>Second Last Name</AttributeID>
+          <Name>Second Last Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="291a2e86-c296-4887-8579-909ce2be1846">
+          <AttributeID>Gender Student</AttributeID>
+          <Name>Gender Student</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c2a6c3aa-ced8-447c-851a-f3dd61901d44">
+          <AttributeID>Birth Date</AttributeID>
+          <Name>Birth Date</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="88468dcc-e869-40b4-a291-ae7988978969">
+          <AttributeID>Mode Registration</AttributeID>
+          <Name>Mode Registration</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="696d34df-e193-4803-b0de-f7960bfd3bfe">
+          <AttributeID>Level Registration</AttributeID>
+          <Name>Level Registration</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a8985ed3-ca1e-400e-b9e6-9b0861c8c6c8">
+      <ID>Code Student</ID>
+      <Name>Code Student</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="61207d04-a6ee-4727-9bf8-97223beec681">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a049f395-d21e-498d-b547-9694c60af452">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>CodeStudent</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a376635c-509e-4384-8d01-e0edcd2cb5de">
+      <ID>First Name Student</ID>
+      <Name>First Name Student</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f9881087-c26c-4f00-ac2f-5867166a55e0">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="520e14ef-cbef-4a99-ba76-37472308fa17">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>FirstNameStudent</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d31d0581-f595-4ab6-a57d-640693fd2125">
+      <ID>Second Name Student</ID>
+      <Name>Second Name Student</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="84fb092b-a86d-41c9-a140-98b3ff104230">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="da06f6dd-64be-438b-a479-b499b2a8235e">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>SecondNameStudent</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d13423e3-09d5-4db4-91d8-16f958cfaaf0">
+      <ID>First Last Name</ID>
+      <Name>First Last Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2762e99d-762a-4d47-abb8-88f1e48b3e8a">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b95c8c2d-1b6e-4c87-b92f-5284571f9846">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>firstLastName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f6373825-8ec3-46ac-a6c6-28cacdee2a24">
+      <ID>Second Last Name</ID>
+      <Name>Second Last Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="8f29edfb-83ba-4ca1-afdf-d7ba3d3566c7">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="80ce16e0-7897-4748-9446-856890241564">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>SecondLastName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fac8428a-bdd3-4104-9187-098808d9cfac">
+      <ID>Gender Student</ID>
+      <Name>Gender Student</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6ea829d0-acf8-4e15-860d-d28b2d51c228">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="8b5dde0c-2842-4e1b-9fd7-a9840d4ba6a3">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>GenderStudent</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c30d3a8a-b952-4390-8103-74c3f03ffd9b">
+      <ID>Birth Date</ID>
+      <Name>Birth Date</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9786a09b-a8f2-407d-b2c0-19a6483e2e73">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9f8532d0-10bb-4c59-9759-3ecf3aec953e">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>BirthDate</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f23f7eec-b33c-4a8d-aed7-0781cd878144">
+      <ID>Mode Registration</ID>
+      <Name>Mode Registration</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="12a766dd-4c1f-47d4-8ca4-f35f5c9d11e8">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="10e46531-bc6e-4b82-925e-d9247d75c9b8">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>ModeRegistration</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d566e0ca-7cfc-49a6-bf3e-7b373bff6c04">
+      <ID>Level Registration</ID>
+      <Name>Level Registration</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="420b6cef-fe2b-406b-a33b-165f04465b43">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bd92b38d-e655-436a-8c7c-87a8e0b207c8">
+            <TableID>dbo_dimenStudent_dimstudent</TableID>
+            <ColumnID>LevelRegistration</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
